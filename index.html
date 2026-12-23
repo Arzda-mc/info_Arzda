@@ -2,13 +2,15 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=1024, initial-scale=0.38, minimum-scale=0.25, maximum-scale=3, user-scalable=yes">
+<meta name="viewport" content="width=1024, initial-scale=0.375, user-scalable=yes">
 <meta name="theme-color" content="#090608">
 <meta name="description" content="Arzda؛ سازنده و طراح وب‌سایت‌های گیمینگ. معرفی مسیر، نمونه‌کارها، مخزن پروژه‌ها و راه‌های همکاری.">
 <meta name="author" content="Arzda">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://arzda-mc.github.io/info_Arzda/">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="preload" href="./Music.mp3" as="audio" type="audio/mpeg">
+<script src="./music.js" defer></script>
 <link rel="manifest" href="./manifest.webmanifest">
 <meta property="og:type" content="website"><meta property="og:locale" content="fa_IR">
 <meta property="og:title" content="Arzda | دفتر پروژه‌ها">
@@ -25,6 +27,8 @@
  --glow:0 20px 70px #0008
 }
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}
+/* Keep the fixed desktop canvas from drifting sideways on mobile; visual layers remain unchanged. */
+html,body{overflow-x:clip;overscroll-behavior-x:none}
 body{margin:0;background:var(--bg);color:var(--paper);font-family:var(--fa);line-height:1.9;overflow-x:hidden}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-3;background:
  radial-gradient(ellipse at 82% 7%,#49234c55,transparent 30%),
@@ -56,15 +60,27 @@ header{position:sticky;top:0;z-index:20;background:#080d15;border-bottom:1px sol
 .btn.alt{background:#121c29;border-color:#3a5267;color:#d5e5ee;box-shadow:none}.btn.alt:hover{border-color:var(--cyan);color:var(--cyan)}
 .microline{display:flex;align-items:center;gap:13px;margin-top:35px;color:#8395a9;font:10px var(--mono);direction:ltr}
 .microline:before{content:"";width:42px;height:1px;background:var(--violet)}
-.portrait-wrap{position:relative;isolation:isolate;justify-self:center;width:205px;padding:10px;background:linear-gradient(145deg,#9af5e9 0%,#69d7d1 18%,#a88bff 52%,#ff557e 82%,#7d183b 100%);border-radius:10px;box-shadow:0 0 0 1px #ffffff22,0 0 24px #69d7d133,0 0 42px #d32f5530,0 18px 38px #000b}
-.portrait-wrap:before{content:"";position:absolute;inset:-16px;border:1px solid #52677d66;border-radius:10px;transform:rotate(2deg)}
-.portrait-wrap:after{content:"";position:absolute;inset:4px;border:1px solid #ffffff55;border-radius:5px;pointer-events:none;box-shadow:inset 0 0 22px #ffffff12}
-.portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 42%;display:block;position:relative;z-index:1;border-radius:4px;box-shadow:inset 0 0 0 1px #ffffff30;image-rendering:auto}
-.portrait-stamp{position:absolute;z-index:2;bottom:-17px;left:-27px;background:#0d1520;border:1px solid #496276;padding:10px 15px;font:10px var(--mono);direction:ltr;letter-spacing:1px;box-shadow:0 10px 25px #0008}
+.portrait-wrap{position:relative;isolation:isolate;justify-self:center;width:230px;padding:10px;background:linear-gradient(145deg,#310b18 0%,#10070d 42%,#5b1027 72%,#16070d 100%);border:1px solid #9f2345;border-radius:12px;box-shadow:0 0 0 1px #ffffff18,0 0 18px #9f183944,0 0 34px #d32f5522,0 18px 38px #000c}
+.portrait-wrap:before{content:"";position:absolute;inset:-17px;border:1px solid #b52a4c88;border-radius:14px;z-index:-2;background:radial-gradient(ellipse at 50% 0%,#a9143833,transparent 58%);box-shadow:0 0 18px #9f183922}
+.portrait-wrap:after{content:"";position:absolute;inset:4px;border:1px solid #d94b6688;border-radius:7px;pointer-events:none;box-shadow:inset 0 0 14px #a20d3822}
+/* Blood fountain stays OUTSIDE the portrait. The photo sits above this layer. */
+.portrait-blood{position:absolute;z-index:0;pointer-events:none;inset:-42px;border-radius:18px;overflow:visible;opacity:.96;background:radial-gradient(ellipse at 50% 100%,#b20f3540 0,transparent 48%)}
+.portrait-blood:before,.portrait-blood:after{content:"";position:absolute;bottom:7%;width:34px;height:58%;border-radius:50%;border:3px solid transparent;border-top-color:#e52d55;border-left-color:#a80e36;filter:drop-shadow(0 0 5px #ed315b99);opacity:.8}
+.portrait-blood:before{left:-22px;transform:rotate(-25deg);animation:fountainLeft 2.8s ease-in-out infinite}
+.portrait-blood:after{right:-22px;transform:scaleX(-1) rotate(-25deg);animation:fountainRight 3.1s ease-in-out infinite}
+.blood-splash{position:absolute;z-index:0;bottom:8%;width:6px;height:13px;border-radius:70% 30% 65% 35%;background:linear-gradient(145deg,#ff8096,#d51b49 55%,#720b28);box-shadow:0 0 8px #f22b5c99;opacity:0;pointer-events:none;animation:splashRise 1.9s ease-out infinite}
+.blood-splash:nth-child(1){left:-25px;animation-delay:-.2s}.blood-splash:nth-child(2){left:-37px;animation-delay:-1.1s}.blood-splash:nth-child(3){left:-12px;animation-delay:-.8s}.blood-splash:nth-child(4){right:-25px;animation-delay:-.6s}.blood-splash:nth-child(5){right:-37px;animation-delay:-1.5s}.blood-splash:nth-child(6){right:-12px;animation-delay:-1s}
+@keyframes splashRise{0%{transform:translate3d(0,8px,0) scale(.55);opacity:0}18%{opacity:.95}65%{opacity:.8}100%{transform:translate3d(var(--drift,8px),-88px,0) scale(.8);opacity:0}}
+@keyframes fountainLeft{0%,100%{transform:rotate(-25deg) scaleY(.88);opacity:.55}50%{transform:rotate(-14deg) scaleY(1.08);opacity:.95}}
+@keyframes fountainRight{0%,100%{transform:scaleX(-1) rotate(-25deg) scaleY(.9);opacity:.6}50%{transform:scaleX(-1) rotate(-13deg) scaleY(1.1);opacity:.95}}
+@media(prefers-reduced-motion:reduce){.portrait-blood:before,.portrait-blood:after,.blood-splash{animation:none;opacity:.65}}
+.portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 42%;display:block;position:relative;z-index:2;border-radius:6px;box-shadow:0 0 0 1px #ffffff55,0 8px 28px #0009;image-rendering:auto;filter:contrast(1.07) saturate(1.08)}
+.portrait-stamp{position:absolute;z-index:3;bottom:-20px;left:-31px;background:linear-gradient(135deg,#101722,#230d19);border:1px solid #ff718b;padding:11px 16px;font:10px var(--mono);direction:ltr;letter-spacing:1.2px;box-shadow:0 0 20px #d32f5566,0 12px 28px #000b}
+@keyframes portraitAura{0%,100%{box-shadow:0 0 0 1px #ffffff35,0 0 22px #69d7d155,0 0 48px #d32f5566,0 0 82px #d32f552c,0 22px 48px #000c}50%{box-shadow:0 0 0 1px #ffffff55,0 0 30px #a88bff77,0 0 62px #ff315e88,0 0 100px #d32f5540,0 22px 48px #000c}}
 .portrait-stamp b{color:var(--cyan)}.orbit{position:absolute;z-index:0;right:-44px;top:25px;width:86px;height:86px;border:1px dashed #a88bff88;border-radius:50%;opacity:.8}
 .orbit:after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--red-soft);top:9px;left:15px;box-shadow:0 0 15px #f22}
 .side-note{position:absolute;bottom:48px;left:0;writing-mode:vertical-rl;transform:rotate(180deg);font:9px var(--mono);color:#64778a;letter-spacing:3px}
-.section{padding:54px 0;border-top:1px solid #263648}
+.section{padding:54px 0;border-top:1px solid #263648;content-visibility:auto;contain-intrinsic-size:auto 620px}
 .section-head{display:grid;grid-template-columns:100px 1fr;gap:20px;align-items:start;margin-bottom:34px}
 .section-no{font:11px var(--mono);color:var(--cyan);border-top:1px solid var(--cyan);padding-top:8px;direction:ltr}
 .section-head h2{font-size:clamp(25px,4vw,36px);line-height:1.35;margin:0;font-weight:800;letter-spacing:-1.3px}
@@ -125,11 +141,13 @@ footer{padding:25px 0 38px;border-top:1px solid #293b4d;color:#8192a5;font:9px v
 .foot{display:flex;justify-content:space-between;gap:15px;align-items:center}.foot a{color:var(--cyan)}
 .toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;transition:color .15s,border-color .15s,background-color .15s;z-index:50;background:#111c29;border:1px solid #496278;padding:9px 15px;font-size:11px;pointer-events:none;border-radius:4px}
 .toast.show{opacity:1;transform:translate(-50%,0)}
-.blood{position:fixed;top:-36px;width:3px;height:42px;background:linear-gradient(transparent,#7c1736 35%,#f04469 82%,#ff9aaa);border-radius:0 0 5px 5px;opacity:0;z-index:10;pointer-events:none;animation:drip 19s linear infinite;will-change:transform,opacity;box-shadow:0 0 8px #d32f5544}
-.blood:nth-of-type(2){left:14%;animation-delay:-4s}.blood:nth-of-type(3){left:51%;animation-delay:-9s}.blood:nth-of-type(4){left:87%;animation-delay:-6s}
-@keyframes drip{0%{transform:translateY(0);opacity:0}10%{opacity:.42}90%{opacity:.25}100%{transform:translateY(110vh);opacity:0}}
+.blood{position:fixed;top:-58px;width:4px;height:64px;background:linear-gradient(transparent,#5d1029 22%,#9f183d 48%,#f04469 82%,#ff9aaa);border-radius:0 0 7px 7px;opacity:0;z-index:10;pointer-events:none;animation:drip 16s linear infinite}
+.blood:nth-of-type(2n){width:5px;height:76px}.blood:nth-of-type(3n){width:3px;height:48px;animation-duration:15s}
+.blood:nth-of-type(2){left:8%;animation-delay:-4s}.blood:nth-of-type(3){left:16%;animation-delay:-9s}.blood:nth-of-type(4){left:24%;animation-delay:-6s}.blood:nth-of-type(5){left:31%;animation-delay:-2s}.blood:nth-of-type(6){left:39%;animation-delay:-11s}.blood:nth-of-type(7){left:47%;animation-delay:-5s}.blood:nth-of-type(8){left:55%;animation-delay:-8s}.blood:nth-of-type(9){left:63%;animation-delay:-1s}.blood:nth-of-type(10){left:71%;animation-delay:-10s}.blood:nth-of-type(11){left:79%;animation-delay:-3s}.blood:nth-of-type(12){left:87%;animation-delay:-7s}.blood:nth-of-type(13){left:95%;animation-delay:-12s}
+@keyframes drip{0%{transform:translateY(0) scaleY(.65);opacity:0}9%{opacity:.72}86%{opacity:.48}100%{transform:translateY(112vh) scaleY(1.2);opacity:0}}
+
 body.calm .blood{display:none}body.calm .orbit{display:none}
-.blood-stain{position:fixed;pointer-events:none;z-index:-1;width:130px;height:190px;opacity:.11;background:radial-gradient(ellipse at 50% 0%,#9d1838 0 7%,transparent 8%),radial-gradient(ellipse at 48% 18%,#72152d 0 13%,transparent 14%),radial-gradient(ellipse at 52% 38%,#5a1026 0 18%,transparent 19%);filter:blur(5px);transform:rotate(12deg)}
+.blood-stain{position:fixed;pointer-events:none;z-index:-1;width:190px;height:250px;opacity:.17;background:radial-gradient(ellipse at 50% 0%,#9d1838 0 7%,transparent 8%),radial-gradient(ellipse at 48% 18%,#72152d 0 13%,transparent 14%),radial-gradient(ellipse at 52% 38%,#5a1026 0 18%,transparent 19%);filter:blur(5px);transform:rotate(12deg)}
 @media(max-width:850px){.calendar-layout{grid-template-columns:1fr 220px;gap:14px}.section{padding:40px 0}.cal-week span{font-size:9px;padding:4px 0}}
 @media(hover:none){.project:hover,.service:hover,.round:hover{transform:none;box-shadow:none}}
 @media(max-width:850px){.hero{grid-template-columns:1fr 300px;gap:35px}.portrait-wrap{width:205px}.navlinks{gap:12px}.navlinks a{font-size:10px}.project{grid-template-columns:45px 1fr 145px}.about-grid{gap:25px}}
@@ -151,7 +169,7 @@ body.calm .blood{display:none}body.calm .orbit{display:none}
 </style>
 </head>
 <body>
-<i class="blood" style="left:12%;animation-delay:-3s"></i><i class="blood" style="left:34%;animation-delay:-11s"></i><i class="blood" style="left:61%;animation-delay:-7s"></i><i class="blood" style="left:88%;animation-delay:-15s"></i>
+<i class="blood" style="left:4%;animation-delay:-3s"></i><i class="blood" style="left:12%;animation-delay:-11s"></i><i class="blood" style="left:20%;animation-delay:-7s"></i><i class="blood" style="left:28%;animation-delay:-15s"></i><i class="blood" style="left:36%;animation-delay:-5s"></i><i class="blood" style="left:44%;animation-delay:-13s"></i><i class="blood" style="left:52%;animation-delay:-8s"></i><i class="blood" style="left:60%;animation-delay:-2s"></i><i class="blood" style="left:68%;animation-delay:-10s"></i><i class="blood" style="left:76%;animation-delay:-6s"></i><i class="blood" style="left:84%;animation-delay:-14s"></i><i class="blood" style="left:92%;animation-delay:-4s"></i>
 
 <header><div class="shell nav">
 <a class="wordmark" href="#top"><span class="sigil"><span>A</span></span><span>ARZDA<br><small style="font-size:8px;color:#9b838c">PERSONAL FIELD NOTES</small></span></a>
@@ -164,7 +182,7 @@ body.calm .blood{display:none}body.calm .orbit{display:none}
 <p class="lead">سلام و درود. من <strong>Arzda</strong> هستم؛ اینجا دفتر کارهای من است، نه یک رزومه‌ی رسمی و خشک. سه وب‌سایت برای دو کلن و یک سرور ساخته‌ام و هنوز دارم یاد می‌گیرم، خراب می‌کنم، اصلاح می‌کنم و چیزهای تازه می‌سازم. این صفحه جایی‌ست برای دیدن ردّ این مسیر.</p>
 <div class="cta"><a class="btn" href="#work">دیدن کارها <span>↙</span></a><a class="btn alt" href="#contact">شروع یک همکاری <span>↗</span></a></div>
 <div class="microline">03 SITES&nbsp; / &nbsp;02 CLANS&nbsp; / &nbsp;01 SERVER</div></div>
-<div class="portrait-wrap"><div class="orbit"></div><img class="portrait" src="./Arzda.webp" alt="تصویر پروفایل Arzda" width="480" height="600" fetchpriority="high"><div class="portrait-stamp"><b>ARZDA</b><br>DESIGN / BUILD / LEARN</div></div>
+<div class="portrait-wrap"><div class="orbit"></div><div class="portrait-blood" aria-hidden="true"></div><i class="blood-splash" aria-hidden="true"></i><i class="blood-splash" aria-hidden="true"></i><i class="blood-splash" aria-hidden="true"></i><i class="blood-splash" aria-hidden="true"></i><i class="blood-splash" aria-hidden="true"></i><i class="blood-splash" aria-hidden="true"></i><img class="portrait" src="./Arzda.webp" alt="تصویر پروفایل Arzda" width="480" height="600" fetchpriority="high"><div class="portrait-stamp"><b>ARZDA</b><br>DESIGN / BUILD / LEARN</div></div>
 <div class="side-note">A PERSONAL ARCHIVE — EST. 2026</div>
 </div>
 <section class="section" id="about"><div class="shell"><div class="section-head"><div class="section-no">01 / ME</div><div><h2>نه نقطه‌ی پایان،<br>فقط یک ایستگاه.</h2><p>چند خط درباره کسی که پشت این پروژه‌هاست.</p></div></div>
@@ -250,9 +268,6 @@ function drawCalendar(){let start=monthStart(),p=parts(start),today=parts(noon()
 function updateTime(){let now=new Date(),p=parts(noon()),nf=language==='fa'?faNum:enNum;$('today').textContent=nf.format(p.d)+' / '+nf.format(p.m);$('todayText').textContent=new Intl.DateTimeFormat(language==='fa'?'fa-IR':'en-GB',{timeZone:tz,weekday:'long',year:'numeric',month:'long',day:'numeric'}).format(now)+' · Asia/Tehran';$('clock').textContent=new Intl.DateTimeFormat(language==='fa'?'fa-IR':'en-GB',{timeZone:tz,hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(now)}
 $('prev').onclick=()=>{monthOffset--;drawCalendar()};$('next').onclick=()=>{monthOffset++;drawCalendar()};
 drawCalendar();updateTime();setInterval(updateTime,1000);$('year').textContent=new Date().getFullYear();
-// Start background music only after the visitor's first real interaction (browser autoplay policy).
-let musicStarted=false;const startMusic=()=>{if(musicStarted)return;musicStarted=true;const candidates=['./موزیک.mp3','./music.mp3','./Music.mp3'];let index=0;const audio=new Audio();audio.loop=true;audio.preload='none';const tryNext=()=>{if(index>=candidates.length)return;audio.src=candidates[index++];audio.play().catch(()=>{if(index<candidates.length)tryNext()})};audio.addEventListener('error',()=>{if(index<candidates.length)tryNext()});tryNext();};
-['pointerdown','touchstart','keydown','click'].forEach(evt=>document.addEventListener(evt,startMusic,{once:true,passive:true}));
 if('serviceWorker'in navigator){let busy=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!busy){busy=true;location.reload()}});addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').then(r=>r.update().catch(()=>{})).catch(()=>{}))}
 })();
 </script>
