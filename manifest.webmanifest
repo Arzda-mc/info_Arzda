@@ -1,0 +1,12 @@
+{
+  "name":"Arzda | Personal Field Notes",
+  "short_name":"Arzda",
+  "lang":"fa",
+  "dir":"rtl",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#090608",
+  "theme_color":"#090608",
+  "icons":[{"src":"./favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

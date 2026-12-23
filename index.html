@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090608">
+<meta name="description" content="Arzda؛ سازنده و طراح وب‌سایت‌های گیمینگ. معرفی مسیر، نمونه‌کارها، مخزن پروژه‌ها و راه‌های همکاری.">
+<meta name="author" content="Arzda">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://arzda-mc.github.io/info_Arzda/">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta property="og:type" content="website"><meta property="og:locale" content="fa_IR">
+<meta property="og:title" content="Arzda | دفتر پروژه‌ها">
+<meta property="og:description" content="سه وب‌سایت، چند تجربه و مسیری که هنوز ادامه دارد.">
+<meta property="og:image" content="https://arzda-mc.github.io/info_Arzda/Arzda.webp">
+<title>Arzda | دفتر شخصی و آرشیو پروژه‌ها</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Arzda","alternateName":"Rzoda","url":"https://arzda-mc.github.io/info_Arzda/","image":"https://arzda-mc.github.io/info_Arzda/Arzda.webp","jobTitle":"طراح و سازنده وب‌سایت","sameAs":["https://github.com/Arzda-mc","https://rubika.ir/Arzda_1","https://t.me/Arzda_1"]}</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+:root{
+ --bg:#080b12;--panel:#101722;--panel2:#141d2a;--paper:#edf1f7;--muted:#9ba9ba;
+ --line:#263648;--red:#d32f55;--red-soft:#ff718b;--cyan:#69d7d1;--violet:#a88bff;
+ --gold:#d9b879;--green:#8bc9a6;--mono:"DM Mono",monospace;--fa:"Vazirmatn",Tahoma,sans-serif;
+ --glow:0 20px 70px #0008
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;background:var(--bg);color:var(--paper);font-family:var(--fa);line-height:1.9;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-3;background:
+ radial-gradient(ellipse at 82% 7%,#49234c55,transparent 30%),
+ radial-gradient(ellipse at 5% 62%,#123b4c66,transparent 34%),
+ radial-gradient(ellipse at 70% 90%,#4a142855,transparent 35%),
+ linear-gradient(130deg,#080b12,#0b111b 55%,#090b13)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;opacity:.22;background-image:
+ linear-gradient(#29405233 1px,transparent 1px),linear-gradient(90deg,#29405233 1px,transparent 1px);
+ background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+.noise{position:fixed;inset:0;pointer-events:none;z-index:30;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}button{font:inherit}.shell{width:min(1010px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:#080d15eF;border-bottom:1px solid #293849;backdrop-filter:blur(16px)}
+.nav{height:62px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.wordmark{direction:ltr;display:flex;align-items:center;gap:12px;font:500 13px var(--mono);letter-spacing:2px}
+.sigil{width:34px;height:34px;border:1px solid var(--cyan);display:grid;place-items:center;transform:rotate(45deg);color:var(--cyan);font:700 15px var(--fa);box-shadow:0 0 22px #69d7d122}
+.sigil span{transform:rotate(-45deg)}.navlinks{display:flex;gap:21px;font-size:11px;color:#b8c5d3}
+.navlinks a{position:relative;transition:.2s}.navlinks a:hover{color:var(--cyan)}
+.navlinks a:after{content:"";position:absolute;right:0;bottom:-8px;width:0;height:1px;background:var(--cyan);transition:.25s}.navlinks a:hover:after{width:100%}
+.navtools{display:flex;gap:8px}.round{width:36px;height:36px;border:1px solid #34485c;background:#111a26;color:#d9e3ed;border-radius:10px;cursor:pointer;transition:.2s}
+.round:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px);box-shadow:0 6px 20px #69d7d122}.hamb{display:none}
+.hero{min-height:510px;display:grid;grid-template-columns:1fr 330px;align-items:center;gap:42px;padding:42px 0 54px;position:relative}
+.hero-copy{position:relative;z-index:1}.eyebrow,.mono{font:10px var(--mono);letter-spacing:2px;color:var(--cyan);direction:ltr}
+.eyebrow{display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:25px;height:1px;background:var(--cyan)}
+.hero h1{font:900 clamp(64px,9vw,108px)/.95 var(--fa);margin:23px 0 8px;letter-spacing:-7px;direction:ltr;text-align:right;color:#f4f6fb}
+.hero h1 span{color:var(--red-soft);text-shadow:0 0 42px #d32f5544}.pronounce{font:11px var(--mono);color:#92a4b8;direction:ltr;text-align:right;letter-spacing:1.4px}
+.lead{max-width:640px;font-size:12px;line-height:2.2;color:#bdc9d6;margin:29px 0}.lead strong{color:#fff;font-weight:700}
+.cta{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:10px;padding:9px 15px;border:1px solid var(--red);background:linear-gradient(120deg,#9e1d3d,#5c1834);color:white;font-size:11px;transition:.22s;border-radius:5px;box-shadow:0 8px 26px #a91c3c22}
+.btn:hover{background:linear-gradient(120deg,#d32f55,#71305f);transform:translateY(-3px);box-shadow:0 12px 30px #a91c3c44}
+.btn.alt{background:#121c29;border-color:#3a5267;color:#d5e5ee;box-shadow:none}.btn.alt:hover{border-color:var(--cyan);color:var(--cyan)}
+.microline{display:flex;align-items:center;gap:13px;margin-top:35px;color:#8395a9;font:10px var(--mono);direction:ltr}
+.microline:before{content:"";width:42px;height:1px;background:var(--violet)}
+.portrait-wrap{position:relative;justify-self:center;width:205px;padding:10px;background:linear-gradient(145deg,#69d7d155,#a88bff55,#d32f5555);border-radius:8px;box-shadow:var(--glow)}
+.portrait-wrap:before{content:"";position:absolute;inset:-16px;border:1px solid #52677d66;border-radius:10px;transform:rotate(2deg)}
+.portrait-wrap:after{content:"";position:absolute;inset:4px;border:1px solid #ffffff20;border-radius:4px;pointer-events:none}
+.portrait{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;position:relative;z-index:1;filter:brightness(.91) saturate(.78);border-radius:3px}
+.portrait-stamp{position:absolute;z-index:2;bottom:-17px;left:-27px;background:#0d1520;border:1px solid #496276;padding:10px 15px;font:10px var(--mono);direction:ltr;letter-spacing:1px;box-shadow:0 10px 25px #0008}
+.portrait-stamp b{color:var(--cyan)}.orbit{position:absolute;z-index:0;right:-44px;top:25px;width:86px;height:86px;border:1px dashed #a88bff88;border-radius:50%;opacity:.8}
+.orbit:after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--red-soft);top:9px;left:15px;box-shadow:0 0 15px #f22}
+.side-note{position:absolute;bottom:48px;left:0;writing-mode:vertical-rl;transform:rotate(180deg);font:9px var(--mono);color:#64778a;letter-spacing:3px}
+.section{padding:54px 0;border-top:1px solid #263648}
+.section-head{display:grid;grid-template-columns:100px 1fr;gap:20px;align-items:start;margin-bottom:34px}
+.section-no{font:11px var(--mono);color:var(--cyan);border-top:1px solid var(--cyan);padding-top:8px;direction:ltr}
+.section-head h2{font-size:clamp(25px,4vw,36px);line-height:1.35;margin:0;font-weight:800;letter-spacing:-1.3px}
+.section-head p{margin:8px 0 0;color:#91a2b5;font-size:12px;max-width:540px}
+.about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:48px}
+.about-text{font-size:11px;line-height:2.2;color:#c0ccd8}.about-text p{margin:0 0 17px}
+.aside-quote{border-right:2px solid var(--violet);padding:4px 18px;color:#e3ddf8;font-size:16px;line-height:2.1;margin-top:25px}
+.facts{border-top:1px solid #34485a;background:linear-gradient(145deg,#10192599,#0c131d55);padding:0 16px}
+.fact{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-bottom:1px solid #263648;font-size:11px}.fact span{color:#95a5b7}.fact b{font:12px var(--mono);color:var(--cyan);direction:ltr}
+.project-list{border-top:1px solid #35495d}
+.project{display:grid;grid-template-columns:65px 1fr 185px;gap:22px;align-items:center;padding:18px 10px;border-bottom:1px solid #293a4c;transition:.25s;position:relative}
+.project:before{content:"";position:absolute;right:0;top:0;bottom:0;width:2px;background:linear-gradient(var(--cyan),var(--violet),var(--red));transform:scaleY(0);transition:.25s}
+.project:hover{background:linear-gradient(90deg,transparent,#162435aa);padding-right:22px}.project:hover:before{transform:scaleY(1)}
+.project-index{font:13px var(--mono);color:var(--violet);direction:ltr}
+.project h3{margin:0;font-size:16px;font-weight:700}.project .type{font:9px var(--mono);color:var(--cyan);letter-spacing:1.4px;direction:ltr}
+.project p{font-size:11px;color:#9eafc0;margin:7px 0 0;max-width:650px}
+.project-links{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.project-links a{font-size:10px;color:#d6c6ef;border-bottom:1px solid #5b4b82;padding-bottom:2px;transition:.2s}
+.project-links a:hover{color:var(--cyan);border-color:var(--cyan)}
+.archive-box{display:grid;grid-template-columns:1fr 1fr;border:1px solid #304457;background:#0d141e}
+.repo{padding:19px 22px;display:flex;justify-content:space-between;align-items:center;gap:15px;border-bottom:1px solid #293b4e}
+.repo:nth-child(odd){border-left:1px solid #293b4e}.repo b{font-size:12px}.repo small{display:block;color:#8093a8;font:9px var(--mono);direction:ltr;margin-top:4px}
+.repo a{font:9px var(--mono);color:var(--cyan);white-space:nowrap}.repo a:hover{color:#fff}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#35495d;border:1px solid #35495d}
+.service{background:linear-gradient(145deg,#131e2b,#0d141e);padding:18px 16px;min-height:150px;transition:.25s}
+.service:hover{background:linear-gradient(145deg,#1b2b3c,#101925);transform:translateY(-4px)}
+.service .n{font:10px var(--mono);color:var(--gold)}.service h3{font-size:15px;margin:12px 0 7px}
+.service p{font-size:11px;color:#a6b5c5;margin:0;line-height:2.2}
+.disclaimer{font-size:10px;color:#92a1b1;margin-top:16px;border-right:2px solid var(--gold);padding-right:12px}
+.calendar-layout{display:grid;grid-template-columns:1fr 270px;gap:22px}
+.cal{border:1px solid #34495c;padding:16px;background:#0d151f}
+.cal-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.cal-top h3{margin:0;font-size:15px}.cal-top button{width:31px;height:31px;background:#142131;color:#dbe5ed;border:1px solid #40576b;cursor:pointer;border-radius:4px}
+.cal-top button:hover{border-color:var(--cyan);color:var(--cyan)}
+.cal-week,.cal-days{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;gap:5px}
+.cal-week span{font-size:10px;color:var(--cyan);padding:7px 0}
+.cal-day{padding:8px 0;font-size:11px;color:#c6d1dc;border-radius:4px}
+.cal-day.today{background:linear-gradient(135deg,#9e1d3d,#56305e);color:#fff;box-shadow:0 0 18px #9f123e44}
+.cal-day.empty{opacity:0}
+.date-panel{background:radial-gradient(ellipse at 95% 0%,#25475c,#111b29 60%);border:1px solid #40556a;padding:18px;display:flex;flex-direction:column;justify-content:center}
+.date-panel small{font:10px var(--mono);color:var(--cyan);letter-spacing:1px}
+.date-panel strong{font-size:26px;margin:9px 0;color:#f0eafa}
+.date-panel p{font-size:11px;color:#c0ccd8;margin:0}
+.date-panel .time{font:12px var(--mono);color:var(--gold);margin-top:20px;direction:ltr}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+.contact-list{border-top:1px solid #34485c}
+.contact-row{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #293b4d;font-size:12px}
+.contact-row span{color:#9eafc0}.contact-row a{font:11px var(--mono);direction:ltr;color:var(--cyan)}
+.contact-row a:hover{color:white}
+.support{border:1px solid #43556d;padding:19px;position:relative;background:radial-gradient(ellipse at 90% 0%,#3b285b88,transparent 60%),linear-gradient(135deg,#131c2a,#11101a)}
+.support:after{content:"✳";position:absolute;left:18px;top:9px;color:var(--violet);font-size:45px;opacity:.3}
+.support h3{font-size:21px;margin:5px 0}.support p{font-size:11px;color:#b0bdcb;max-width:360px}
+.profile-tools{margin-top:30px;border-top:1px solid #293b4d;padding-top:14px}
+.profile-tools summary{font-size:11px;color:var(--cyan);cursor:pointer}.profile-tools p{font-size:10px;color:#91a0b0}
+.profile-tools input{display:none}.tiny-btn{border:1px solid #40576b;background:#121d2a;color:#d5e0e9;padding:7px 11px;font-size:10px;cursor:pointer;margin:4px;border-radius:3px}
+.tiny-btn:hover{border-color:var(--cyan);color:var(--cyan)}
+footer{padding:25px 0 38px;border-top:1px solid #293b4d;color:#8192a5;font:9px var(--mono)}
+.foot{display:flex;justify-content:space-between;gap:15px;align-items:center}.foot a{color:var(--cyan)}
+.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;transition:.25s;z-index:50;background:#111c29;border:1px solid #496278;padding:9px 15px;font-size:11px;pointer-events:none;border-radius:4px}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.blood{position:fixed;top:-30px;width:2px;height:25px;background:linear-gradient(transparent,#d32f55);opacity:0;z-index:10;pointer-events:none;animation:drip 15s linear infinite}
+.blood:nth-of-type(2){left:14%;animation-delay:-4s}.blood:nth-of-type(3){left:51%;animation-delay:-9s}.blood:nth-of-type(4){left:87%;animation-delay:-6s}
+@keyframes drip{0%{transform:translateY(0);opacity:0}10%{opacity:.42}90%{opacity:.25}100%{transform:translateY(110vh);opacity:0}}
+body.calm .blood{display:none}body.calm .orbit{display:none}
+@media(max-width:850px){.hero{grid-template-columns:1fr 300px;gap:35px}.portrait-wrap{width:205px}.navlinks{gap:12px}.navlinks a{font-size:10px}.project{grid-template-columns:45px 1fr 145px}.about-grid{gap:25px}}
+@media(max-width:620px){
+ .shell{width:calc(100% - 28px)}.nav{height:62px}.hamb{display:block}
+ .navlinks{display:none;position:absolute;top:62px;right:14px;left:14px;background:#0e1722;border:1px solid #40566b;padding:14px;grid-template-columns:1fr 1fr;gap:13px}
+ .navlinks.open{display:grid}.hero{display:flex;flex-direction:column-reverse;align-items:stretch;gap:38px;min-height:0;padding:52px 0 75px}
+ .portrait-wrap{width:190px;margin:0 auto 5px}.hero h1{font-size:88px;text-align:center;letter-spacing:-5px}.pronounce{text-align:center}
+ .hero-copy{text-align:center}.lead{font-size:13px;text-align:right;margin:22px 0}.cta{justify-content:center}
+ .microline{justify-content:center}.side-note{display:none}.section{padding:62px 0}
+ .section-head{grid-template-columns:45px 1fr;gap:12px}.section-head h2{font-size:30px}
+ .about-grid{grid-template-columns:1fr}.project{grid-template-columns:32px 1fr;gap:12px}
+ .project-links{grid-column:2;flex-direction:row;gap:18px}.project h3{font-size:16px}
+ .archive-box{grid-template-columns:1fr}.repo:nth-child(odd){border-left:0}
+ .services{grid-template-columns:1fr}.service{min-height:0}
+ .calendar-layout,.contact-grid{grid-template-columns:1fr}.date-panel{min-height:180px}
+ .foot{flex-direction:column;text-align:center}.cal-day{padding:6px 0}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+</style>
+</head>
+<body>
+<div class="noise"></div><i class="blood" style="left:7%"></i><i class="blood"></i><i class="blood"></i><i class="blood"></i>
+<header><div class="shell nav">
+<a class="wordmark" href="#top"><span class="sigil"><span>A</span></span><span>ARZDA<br><small style="font-size:8px;color:#9b838c">PERSONAL FIELD NOTES</small></span></a>
+<nav class="navlinks" id="navlinks"><a href="#about">درباره من</a><a href="#work">کارها</a><a href="#repos">مخزن‌ها</a><a href="#services">همکاری</a><a href="#calendar">تقویم</a><a href="#contact">ارتباط</a></nav>
+<div class="navtools"><button class="round" id="music" title="موسیقی" aria-label="پخش موسیقی">♫</button><button class="round" id="effects" title="تغییر افکت‌ها" aria-label="تغییر افکت‌ها">✳</button><button class="round hamb" id="hamb" aria-label="بازکردن منو">☰</button></div>
+</div></header>
+<main id="top">
+<div class="shell hero">
+<div class="hero-copy"><div class="eyebrow">INDEPENDENT CREATOR / WEB & GAME CULTURE</div><h1>Arz<span>da.</span></h1><div class="pronounce">PRONOUNCED: RZODA</div>
+<p class="lead">سلام و درود. من <strong>Arzda</strong> هستم؛ اینجا دفتر کارهای من است، نه یک رزومه‌ی رسمی و خشک. سه وب‌سایت برای دو کلن و یک سرور ساخته‌ام و هنوز دارم یاد می‌گیرم، خراب می‌کنم، اصلاح می‌کنم و چیزهای تازه می‌سازم. این صفحه جایی‌ست برای دیدن ردّ این مسیر.</p>
+<div class="cta"><a class="btn" href="#work">دیدن کارها <span>↙</span></a><a class="btn alt" href="#contact">شروع یک همکاری <span>↗</span></a></div>
+<div class="microline">03 SITES&nbsp; / &nbsp;02 CLANS&nbsp; / &nbsp;01 SERVER</div></div>
+<div class="portrait-wrap"><div class="orbit"></div><img class="portrait" src="./Arzda.webp" alt="تصویر پروفایل Arzda" width="480" height="600" fetchpriority="high"><div class="portrait-stamp"><b>ARZDA</b><br>DESIGN / BUILD / LEARN</div></div>
+<div class="side-note">A PERSONAL ARCHIVE — EST. 2026</div>
+</div>
+<section class="section" id="about"><div class="shell"><div class="section-head"><div class="section-no">01 / ME</div><div><h2>نه نقطه‌ی پایان،<br>فقط یک ایستگاه.</h2><p>چند خط درباره کسی که پشت این پروژه‌هاست.</p></div></div>
+<div class="about-grid"><div class="about-text"><p>برای من ساختن سایت فقط کنار هم چیدن چند صفحه نیست. دوست دارم هر پروژه حال‌وهوای خودش را داشته باشد؛ از رنگ و هویت بصری گرفته تا سرعت، تجربه‌ی موبایل و جزئیاتی که شاید در نگاه اول دیده نشوند.</p><p>تا امروز تجربه‌ی طراحی و توسعه‌ی سه وب‌سایت را داشته‌ام: دو پروژه برای کلن‌ها و یکی برای یک سرور بازی. این‌ها شروع مسیرند، نه فهرست افتخارات. هنوز چیزهای زیادی برای یادگرفتن و بهترکردن وجود دارد.</p><div class="aside-quote">«هر پروژه باید امضای خودش را داشته باشد؛ نه فقط یک قالب تکراری.»</div></div>
+<div class="facts"><div class="fact"><span>وب‌سایت‌های ساخته‌شده</span><b>03</b></div><div class="fact"><span>پروژه‌های کلن</span><b>02</b></div><div class="fact"><span>پروژه‌ی سرور</span><b>01</b></div><div class="fact"><span>وضعیت فعلی</span><b>IN PROGRESS</b></div><div class="fact"><span>حوزه‌ی مورد علاقه</span><b>WEB / GAME</b></div></div></div></div></section>
+<section class="section" id="work"><div class="shell"><div class="section-head"><div class="section-no">02 / WORK</div><div><h2>چیزهایی که ساخته‌ام.</h2><p>سه تجربه‌ی منتشرشده، به ترتیب معرفی.</p></div></div>
+<div class="project-list">
+<article class="project"><div class="project-index">01</div><div><div class="type">MINECRAFT / CLAN</div><h3>کلن LEON</h3><p>وب‌سایت کلن لئون؛ فضایی برای معرفی اعضا، هویت کلن و محتوای جامعه‌ی Minecraft.</p></div><div class="project-links"><a href="https://arzda-mc.github.io/Leon/" target="_blank" rel="noopener">مشاهده‌ی وب‌سایت ↗</a><a href="https://github.com/Arzda-mc/Leon" target="_blank" rel="noopener">مخزن کد ↗</a></div></article>
+<article class="project"><div class="project-index">02</div><div><div class="type">MINECRAFT / CLAN</div><h3>کلن نازی · Persian Mine</h3><p>پروژه‌ی وب مرتبط با کلن نقش‌آفرینی در مجموعه‌ی Persian Mine. عنوان این مورد نام پروژه است.</p></div><div class="project-links"><a href="https://arzda-mc.github.io/nazism-persian-mine/" target="_blank" rel="noopener">مشاهده‌ی وب‌سایت ↗</a><a href="https://github.com/Arzda-mc/nazism-persian-mine" target="_blank" rel="noopener">مخزن کد ↗</a></div></article>
+<article class="project"><div class="project-index">03</div><div><div class="type">MINECRAFT / SERVER</div><h3>ZenusGaming</h3><p>وب‌سایت سرور زنوس گیمینگ؛ معرفی فضای بازی و اطلاعات مربوط به سرور.</p></div><div class="project-links"><a href="https://arzda-mc.github.io/ZenusGaming/" target="_blank" rel="noopener">مشاهده‌ی وب‌سایت ↗</a><a href="https://github.com/Arzda-mc/ZenusGaming" target="_blank" rel="noopener">مخزن کد ↗</a></div></article>
+</div></div></section>
+<section class="section" id="repos"><div class="shell"><div class="section-head"><div class="section-no">03 / SOURCE</div><div><h2>پشت صحنه‌ی پروژه‌ها.</h2><p>مخزن‌های عمومی GitHub برای دیدن ساختار و فایل‌های هر پروژه.</p></div></div>
+<div class="archive-box">
+<div class="repo"><div><b>LEON</b><small>ARZDA-MC / LEON</small></div><a href="https://github.com/Arzda-mc/Leon" target="_blank" rel="noopener">OPEN REPOSITORY ↗</a></div>
+<div class="repo"><div><b>Persian Mine · Clan</b><small>ARZDA-MC / NAZISM-PERSIAN-MINE</small></div><a href="https://github.com/Arzda-mc/nazism-persian-mine" target="_blank" rel="noopener">OPEN REPOSITORY ↗</a></div>
+<div class="repo"><div><b>ZenusGaming</b><small>ARZDA-MC / ZENUSGAMING</small></div><a href="https://github.com/Arzda-mc/ZenusGaming" target="_blank" rel="noopener">OPEN REPOSITORY ↗</a></div>
+<div class="repo"><div><b>info_Arzda</b><small>ARZDA-MC / INFO_ARZDA</small></div><a href="https://github.com/Arzda-mc/info_Arzda" target="_blank" rel="noopener">OPEN REPOSITORY ↗</a></div>
+</div></div></section>
+<section class="section" id="services"><div class="shell"><div class="section-head"><div class="section-no">04 / OFFER</div><div><h2>تقریباً هر ایده‌ای، یک وب‌سایت.</h2><p>فرقی نمی‌کند برای کسب‌وکار، مجموعه، کلن، سرور بازی، نمونه‌کار شخصی، فروشگاه، وب‌سایت معرفی یا یک ایده‌ی کاملاً متفاوت سایت بخواهی؛ می‌توانم متناسب با نیاز و سلیقه‌ات طراحی و پیاده‌سازی‌اش کنم.</p></div></div>
+<div class="services"><article class="service"><div class="n">A / IDENTITY</div><h3>طراحی انواع وب‌سایت</h3><p>رنگ، چیدمان و حال‌وهوایی که با شخصیت مجموعه‌ی شما هماهنگ باشد.</p></article><article class="service"><div class="n">B / EXPERIENCE</div><h3>امکانات متناسب با نیاز</h3><p>فرم‌ها، گالری، پنل معرفی، تقویم، بخش اخبار، اتصال به شبکه‌های اجتماعی و قابلیت‌های اختصاصی، با توافق و متناسب با پروژه.</p></article><article class="service"><div class="n">C / DISCOVERY</div><h3>آماده‌سازی برای گوگل</h3><p>ساختار فنی سئو، توضیحات صفحات، نقشه‌ی سایت و راه‌اندازی Search Console.</p></article></div>
+<p class="disclaimer">هر نوع وب‌سایتی که در ذهن داری قابل بررسی است. قبل از شروع، درباره‌ی امکانات، زمان اجرا و هزینه شفاف صحبت می‌کنیم. برای دیده‌شدن در گوگل می‌توان زیرساخت و محتوا را بهینه کرد، اما رتبه‌ی اول یا زمان قطعی ایندکس‌شدن قابل تضمین نیست.</p></div></section>
+<section class="section" id="calendar"><div class="shell"><div class="section-head"><div class="section-no">05 / TIME</div><div><h2>تقویمِ همین امروز.</h2><p>تاریخ شمسی و ساعت محلی ایران، با درنظرگرفتن منطقه‌ی زمانی تهران.</p></div></div>
+<div class="calendar-layout"><div class="cal"><div class="cal-top"><h3 id="month">—</h3><div><button id="next" aria-label="ماه بعد">‹</button> <button id="prev" aria-label="ماه قبل">›</button></div></div><div class="cal-week"><span>ش</span><span>ی</span><span>د</span><span>س</span><span>چ</span><span>پ</span><span>ج</span></div><div class="cal-days" id="days"></div></div>
+<div class="date-panel"><small>TODAY / TEHRAN</small><strong id="today">—</strong><p id="todayText">در حال دریافت تاریخ…</p><div class="time" id="clock">--:--:--</div></div></div></div></section>
+<section class="section" id="contact"><div class="shell"><div class="section-head"><div class="section-no">06 / CONTACT</div><div><h2>راهی برای شروع گفتگو.</h2><p>برای سفارش طراحی، پیشنهاد همکاری یا صحبت درباره‌ی پروژه‌ها.</p></div></div>
+<div class="contact-grid"><div><div class="contact-list"><div class="contact-row"><span>روبیکا</span><a href="https://rubika.ir/Arzda_1" target="_blank" rel="noopener">@Arzda_1 ↗</a></div><div class="contact-row"><span>تلگرام</span><a href="https://t.me/Arzda_1" target="_blank" rel="noopener">@Arzda_1 ↗</a></div><div class="contact-row"><span>گیت‌هاب</span><a href="https://github.com/Arzda-mc" target="_blank" rel="noopener">Arzda-mc ↗</a></div></div></div>
+<div class="support"><div class="eyebrow">A LITTLE SUPPORT GOES A LONG WAY</div><h3>حمایت از ادامه‌ی مسیر</h3><p>اگر کارها و تجربه‌هایی که اینجا می‌بینی برایت ارزشمند بوده، می‌توانی از ادامه‌ی این مسیر حمایت کنی.</p><a class="btn" href="https://daramet.com/Arzda" target="_blank" rel="noopener">حمایت از Arzda ↗</a></div></div>
+
+</div></section>
+</main>
+<footer><div class="shell foot"><span>© <span id="year"></span> ARZDA / PERSONAL FIELD NOTES</span><a href="https://github.com/Arzda-mc/info_Arzda" target="_blank" rel="noopener">SOURCE ON GITHUB ↗</a><a href="#top">بازگشت به ابتدای صفحه ↑</a></div></footer>
+<audio id="audio" preload="none" loop><source src="./music.mp3" type="audio/mpeg"></audio><div class="toast" id="toast" role="status"></div>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id),tz='Asia/Tehran',num=new Intl.NumberFormat('fa-IR');
+const persian=new Intl.DateTimeFormat('en-u-ca-persian',{timeZone:tz,year:'numeric',month:'numeric',day:'numeric'});
+const monthName=new Intl.DateTimeFormat('fa-IR-u-ca-persian',{timeZone:tz,month:'long'});
+function parts(d){let p={};persian.formatToParts(d).forEach(x=>p[x.type]=x.value);return{y:+p.year,m:+p.month,d:+p.day}}
+function localNoon(){let p={};new Intl.DateTimeFormat('en-CA',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value);return new Date(Date.UTC(+p.year,+p.month-1,+p.day,12))}
+function shift(d,n){return new Date(d.getTime()+n*86400000)}
+let monthOffset=0;
+function monthStart(){let d=localNoon();while(parts(d).d!==1)d=shift(d,-1);if(monthOffset>0){for(let i=0;i<monthOffset;i++){let x=shift(d,32);while(parts(x).d!==1)x=shift(x,-1);d=x}}else if(monthOffset<0){for(let i=0;i>monthOffset;i--){d=shift(d,-1);while(parts(d).d!==1)d=shift(d,-1)}}return d}
+function drawCalendar(){let start=monthStart(),p=parts(start),today=parts(localNoon()),firstWeekday=(start.getUTCDay()+1)%7,days=[],d=start;while(true){let q=parts(d);if(q.y!==p.y||q.m!==p.m)break;days.push(q.d);d=shift(d,1)}$('month').textContent=monthName.format(start)+' '+num.format(p.y);let f=document.createDocumentFragment();for(let i=0;i<42;i++){let n=i-firstWeekday+1,el=document.createElement('span');el.className='cal-day';if(n<1||n>days.length){el.classList.add('empty');el.textContent='·'}else{el.textContent=num.format(n);if(p.y===today.y&&p.m===today.m&&n===today.d)el.classList.add('today')}f.append(el)}$('days').replaceChildren(f)}
+function updateTime(){let now=new Date(),p=parts(localNoon());$('today').textContent=num.format(p.d)+' / '+num.format(p.m);$('todayText').textContent=new Intl.DateTimeFormat('fa-IR',{timeZone:tz,weekday:'long',year:'numeric',month:'long',day:'numeric'}).format(now)+' · Asia/Tehran';$('clock').textContent=new Intl.DateTimeFormat('fa-IR',{timeZone:tz,hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(now)}
+$('prev').onclick=()=>{monthOffset--;drawCalendar()};$('next').onclick=()=>{monthOffset++;drawCalendar()};drawCalendar();updateTime();setInterval(updateTime,1000);$('year').textContent=new Date().getFullYear();
+$('hamb').onclick=()=>$('navlinks').classList.toggle('open');$('navlinks').querySelectorAll('a').forEach(a=>a.onclick=()=>$('navlinks').classList.remove('open'));
+let toastTimer;function toast(t){$('toast').textContent=t;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2800)}
+$('effects').onclick=()=>{document.body.classList.toggle('calm');localStorage.setItem('arzda-calm',document.body.classList.contains('calm')?'1':'0')};if(localStorage.getItem('arzda-calm')==='1')document.body.classList.add('calm');
+const audio=$('audio');let attempted=false;function startMusic(){if(attempted)return;attempted=true;audio.volume=.17;audio.play().catch(()=>{toast('برای فعال‌شدن موسیقی، فایل music.mp3 را کنار index.html قرار بده.');attempted=false})}
+document.addEventListener('click',e=>{if(e.target!==$('music'))startMusic()},{once:true});$('music').onclick=()=>{if(audio.paused){startMusic();audio.play().catch(()=>{})}else audio.pause()};
+if('serviceWorker'in navigator){let reloading=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!reloading){reloading=true;location.reload()}});addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').then(r=>{r.update().catch(()=>{});setInterval(()=>{if(document.visibilityState==='visible')r.update().catch(()=>{})},300000)}).catch(()=>{}))}
+addEventListener('offline',()=>toast('اتصال قطع شد؛ نسخه‌ی ذخیره‌شده‌ی صفحه در دسترس است.'));addEventListener('online',()=>toast('اتصال دوباره برقرار شد.'));
+})();
+</script>
+</body></html>
