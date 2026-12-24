@@ -20,6 +20,7 @@
 <link rel="preload" href="./Music.mp3" as="audio" type="audio/mpeg">
 <script src="./music.js" defer></script>
 <link rel="manifest" href="./manifest.webmanifest">
+<link rel="preload" href="./arzda-header.svg" as="image" type="image/svg+xml">
 <meta property="og:type" content="website"><meta property="og:locale" content="fa_IR">
 <meta property="og:title" content="Arzda | دفتر پروژه‌ها">
 <meta property="og:description" content="سه وب‌سایت، چند تجربه و مسیری که هنوز ادامه دارد.">
@@ -58,6 +59,7 @@ header{position:sticky;top:0;z-index:20;background:#080d15;border-bottom:1px sol
 .navtools{display:flex;gap:8px}.lang-toggle{width:42px;font:500 11px var(--mono);letter-spacing:1px;color:var(--cyan);border-color:#477078}.round{width:36px;height:36px;border:1px solid #34485c;background:#111a26;color:#d9e3ed;border-radius:10px;cursor:pointer;transition:color .15s,border-color .15s,background-color .15s}
 .round:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px);box-shadow:0 6px 20px #69d7d122}.hamb{display:none}
 .hero{min-height:510px;display:grid;grid-template-columns:1fr 330px;align-items:center;gap:42px;padding:42px 0 54px;position:relative}
+.hero-banner{padding:34px 0 48px;position:relative}.hero-banner img{display:block;width:100%;height:auto;max-width:100%;border:1px solid #ffffff20;border-radius:18px;box-shadow:0 18px 54px #0009,0 0 28px #a855f733}
 .hero-copy{position:relative;z-index:1}.eyebrow,.mono{font:10px var(--mono);letter-spacing:2px;color:var(--cyan);direction:ltr}
 .eyebrow{display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:25px;height:1px;background:var(--cyan)}
 .hero h1{font:900 clamp(64px,9vw,108px)/.95 var(--fa);margin:23px 0 8px;letter-spacing:-7px;direction:ltr;text-align:right;color:#f4f6fb}
@@ -185,14 +187,11 @@ body.calm .blood{display:none}body.calm .orbit{display:none}
 <div class="navtools"><button class="round lang-toggle" id="language" type="button" aria-label="Switch language">EN</button></div>
 </div></header>
 <main id="top">
-<div class="shell hero">
-<div class="hero-copy"><div class="eyebrow">INDEPENDENT CREATOR / WEB & GAME CULTURE</div><h1><span class="ar">Ar</span><span class="zda">zda.</span></h1><div class="pronounce">PRONOUNCED: RZODA</div>
-<p class="lead">سلام و درود. من <strong>Arzda</strong> هستم؛ اینجا دفتر کارهای من است، نه یک رزومه‌ی رسمی و خشک. سه وب‌سایت برای دو کلن و یک سرور ساخته‌ام و هنوز دارم یاد می‌گیرم، خراب می‌کنم، اصلاح می‌کنم و چیزهای تازه می‌سازم. این صفحه جایی‌ست برای دیدن ردّ این مسیر.</p>
-<div class="cta"><a class="btn" href="#work">دیدن کارها <span>↙</span></a><a class="btn alt" href="#contact">شروع یک همکاری <span>↗</span></a></div>
-<div class="microline">03 SITES&nbsp; / &nbsp;02 CLANS&nbsp; / &nbsp;01 SERVER</div></div>
-<div class="portrait-wrap"><div class="orbit"></div><div class="portrait-blood" aria-hidden="true"></div><i class="blood-splash" aria-hidden="true"></i><i class="blood-splash" aria-hidden="true"></i><i class="blood-splash" aria-hidden="true"></i><i class="blood-splash" aria-hidden="true"></i><i class="blood-splash" aria-hidden="true"></i><i class="blood-splash" aria-hidden="true"></i><img class="portrait" src="./Arzda.webp" alt="تصویر پروفایل Arzda" width="480" height="600" fetchpriority="high"><div class="portrait-stamp"><b>ARZDA</b><br>DESIGN / BUILD / LEARN</div></div>
-<div class="side-note">A PERSONAL ARCHIVE — EST. 2026</div>
-</div>
+<section class="shell hero-banner" aria-label="هدر معرفی Arzda">
+<img src="./arzda-header.svg"
+     alt="ARZDA. Personal Field Notes. Independent Creator / Web & Game Culture."
+     width="1200" height="430" fetchpriority="high" decoding="async">
+</section>
 <section class="section" id="about"><div class="shell"><div class="section-head"><div class="section-no">01 / ME</div><div><h2>نه نقطه‌ی پایان،<br>فقط یک ایستگاه.</h2><p>چند خط درباره کسی که پشت این پروژه‌هاست.</p></div></div>
 <div class="about-grid"><div class="about-text"><p>برای من ساختن سایت فقط کنار هم چیدن چند صفحه نیست. دوست دارم هر پروژه حال‌وهوای خودش را داشته باشد؛ از رنگ و هویت بصری گرفته تا سرعت، تجربه‌ی موبایل و جزئیاتی که شاید در نگاه اول دیده نشوند.</p><p>تا امروز تجربه‌ی طراحی و توسعه‌ی سه وب‌سایت را داشته‌ام: دو پروژه برای کلن‌ها و یکی برای یک سرور بازی. این‌ها شروع مسیرند، نه فهرست افتخارات. هنوز چیزهای زیادی برای یادگرفتن و بهترکردن وجود دارد.</p><div class="aside-quote">«هر پروژه باید امضای خودش را داشته باشد؛ نه فقط یک قالب تکراری.»</div></div>
 <div class="facts"><div class="fact"><span>وب‌سایت‌های ساخته‌شده</span><b>03</b></div><div class="fact"><span>پروژه‌های کلن</span><b>02</b></div><div class="fact"><span>پروژه‌ی سرور</span><b>01</b></div><div class="fact"><span>وضعیت فعلی</span><b>IN PROGRESS</b></div><div class="fact"><span>حوزه‌ی مورد علاقه</span><b>WEB / GAME</b></div></div></div></div></section>

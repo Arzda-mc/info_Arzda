@@ -1,6 +1,6 @@
 "use strict";
-const CACHE="arzda-site-v8-20261223";
-const CORE=["./","./index.html","./Arzda.webp","./music.js","./favicon.svg","./manifest.webmanifest"];
+const CACHE="arzda-site-v9-20261224";
+const CORE=["./","./index.html","./Arzda.webp","./music.js","./favicon.svg","./manifest.webmanifest","./arzda-header.svg"];
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith("arzda-site-")&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",event=>{
