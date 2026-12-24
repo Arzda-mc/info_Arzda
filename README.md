@@ -1,47 +1,27 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/Arzda.webp" width="180" alt="Arzda profile" />
+<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/arzda-header.svg" width="100%" alt="ARZDA animated header" />
 
-<h1>◇ ARZDA</h1>
-<p><strong>PERSONAL FIELD NOTES</strong></p>
-<p><code>INDEPENDENT CREATOR / WEB & GAME CULTURE</code></p>
+<br/>
 
-<a href="https://arzda-mc.github.io/info_Arzda/">
-  <img src="https://img.shields.io/badge/OPEN_PERSONAL_WEBSITE-E85B78?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open personal website" />
-</a>
-<a href="https://github.com/Arzda-mc">
-  <img src="https://img.shields.io/badge/GITHUB-ARZDA--MC-17202B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-</a>
+<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/Arzda.webp" width="145" alt="Arzda profile" />
 
-<br />
+### PERSONAL FIELD NOTES
+`INDEPENDENT CREATOR / WEB & GAME CULTURE`
 
-<sub>DESIGN&nbsp; / &nbsp;BUILD&nbsp; / &nbsp;LEARN</sub>
+[![WEBSITE](https://img.shields.io/badge/OPEN_PERSONAL_WEBSITE-E85B78?style=for-the-badge&logo=githubpages&logoColor=white)](https://arzda-mc.github.io/info_Arzda/)
+[![GITHUB](https://img.shields.io/badge/GITHUB-ARZDA--MC-20202B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arzda-mc)
+
+`03 SITES`　/　`02 CLANS`　/　`01 SERVER`
 
 </div>
-
----
 
 <div align="right">
 
-## سلام، من Arzda هستم.
-
-اینجا دفتر کارهای من است، نه یک رزومه‌ی رسمی و خشک. سه وب‌سایت برای دو کلن و یک سرور ساخته‌ام و هنوز دارم یاد می‌گیرم، خراب می‌کنم، اصلاح می‌کنم و چیزهای تازه می‌سازم. این صفحه جایی‌ست برای دیدن ردّ این مسیر.
-
-</div>
-
-<div align="center">
-
-| <span style="color:#E85B78">03</span><br/>SITES | <span style="color:#E85B78">02</span><br/>CLANS | <span style="color:#E85B78">01</span><br/>SERVER |
-|:---:|:---:|:---:|
-
-</div>
-
----
-
-<div align="right">
-
-## <span style="color:#E85B78">01 / ME</span>
+## 01 / ME
 # نه نقطه‌ی پایان، فقط یک ایستگاه.
+
+سلام و درود. من **Arzda** هستم؛ اینجا دفتر کارهای من است، نه یک رزومه‌ی رسمی و خشک. سه وب‌سایت برای دو کلن و یک سرور ساخته‌ام و هنوز دارم یاد می‌گیرم، خراب می‌کنم، اصلاح می‌کنم و چیزهای تازه می‌سازم. این صفحه جایی‌ست برای دیدن ردّ این مسیر.
 
 برای من ساختن سایت فقط کنار هم چیدن چند صفحه نیست. دوست دارم هر پروژه حال‌وهوای خودش را داشته باشد؛ از رنگ و هویت بصری گرفته تا سرعت، تجربه‌ی موبایل و جزئیاتی که شاید در نگاه اول دیده نشوند.
 
@@ -51,19 +31,19 @@
 
 > هر پروژه باید امضای خودش را داشته باشد؛ نه فقط یک قالب تکراری.
 
-| مشخصات | مقدار |
-|:--|--:|
-| وب‌سایت‌های ساخته‌شده | `03` |
-| پروژه‌های کلن | `02` |
-| پروژه‌ی سرور | `01` |
-| وضعیت فعلی | `IN PROGRESS` |
-| حوزه‌ی مورد علاقه | `WEB / GAME` |
+<div align="center">
 
----
+| <span style="color:#ff5578">03</span><br/>SITES | <span style="color:#a855f7">02</span><br/>CLANS | <span style="color:#35e6d0">01</span><br/>SERVER |
+|:---:|:---:|:---:|
+| `IN PROGRESS` | `WEB / GAME` | `EST. 2026` |
+
+</div>
+
+<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/divider-crimson.svg" width="100%" alt="Animated neon divider" />
 
 <div align="right">
 
-## <span style="color:#E85B78">02 / WORK</span>
+## 02 / WORK
 # چیزهایی که ساخته‌ام.
 
 سه تجربه‌ی منتشرشده، به ترتیب معرفی.
@@ -72,30 +52,27 @@
 
 <table>
 <tr>
-<td width="12%" align="center"><strong>01</strong></td>
-<td width="68%" dir="rtl">
+<td align="center" width="8%"><strong>01</strong></td>
+<td width="67%">
 
-**کلن LEON**
-
+**کلن LEON**  
 <sub>MINECRAFT / CLAN</sub>
 
 وب‌سایت کلن لئون؛ فضایی برای معرفی اعضا، هویت کلن و محتوای جامعه‌ی Minecraft.
 
 </td>
-<td width="20%" align="center">
+<td align="center" width="25%">
 
-[وب‌سایت ↗](https://arzda-mc.github.io/Leon/)
-
+[مشاهده‌ی وب‌سایت ↗](https://arzda-mc.github.io/Leon/)  
 [مخزن کد ↗](https://github.com/Arzda-mc/Leon)
 
 </td>
 </tr>
 <tr>
 <td align="center"><strong>02</strong></td>
-<td dir="rtl">
+<td>
 
-**کلن نازی · Persian Mine**
-
+**کلن نازی · Persian Mine**  
 <sub>MINECRAFT / CLAN</sub>
 
 پروژه‌ی وب مرتبط با کلن نقش‌آفرینی در مجموعه‌ی Persian Mine. عنوان این مورد نام پروژه است.
@@ -109,10 +86,9 @@
 </tr>
 <tr>
 <td align="center"><strong>03</strong></td>
-<td dir="rtl">
+<td>
 
-**ZenusGaming**
-
+**ZenusGaming**  
 <sub>MINECRAFT / SERVER</sub>
 
 وب‌سایت سرور زنوس گیمینگ؛ معرفی فضای بازی و اطلاعات مربوط به سرور.
@@ -126,11 +102,11 @@
 </tr>
 </table>
 
----
+<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/divider-cyan.svg" width="100%" alt="Animated cyan divider" />
 
 <div align="right">
 
-## <span style="color:#E85B78">03 / SOURCE</span>
+## 03 / SOURCE
 # پشت صحنه‌ی پروژه‌ها.
 
 مخزن‌های عمومی GitHub برای دیدن ساختار و فایل‌های هر پروژه.
@@ -144,11 +120,11 @@
 | **ZenusGaming** | [ARZDA-MC / ZENUSGAMING ↗](https://github.com/Arzda-mc/ZenusGaming) |
 | **info_Arzda** | [ARZDA-MC / INFO_ARZDA ↗](https://github.com/Arzda-mc/info_Arzda) |
 
----
+<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/divider-gold.svg" width="100%" alt="Animated gold divider" />
 
 <div align="right">
 
-## <span style="color:#E85B78">04 / OFFER</span>
+## 04 / OFFER
 # تقریباً هر ایده‌ای، یک وب‌سایت.
 
 فرقی نمی‌کند برای کسب‌وکار، مجموعه، کلن، سرور بازی، نمونه‌کار شخصی، فروشگاه، وب‌سایت معرفی یا یک ایده‌ی کاملاً متفاوت سایت بخواهی؛ می‌توانم متناسب با نیاز و سلیقه‌ات طراحی و پیاده‌سازی‌اش کنم.
@@ -191,13 +167,7 @@
 
 هر نوع وب‌سایتی که در ذهن داری قابل بررسی است. قبل از شروع، درباره‌ی امکانات، زمان اجرا و هزینه شفاف صحبت می‌کنیم. برای دیده‌شدن در گوگل می‌توان زیرساخت و محتوا را بهینه کرد، اما رتبه‌ی اول یا زمان قطعی ایندکس‌شدن قابل تضمین نیست.
 
-</div>
-
----
-
-<div align="right">
-
-## <span style="color:#E85B78">05 / TIME</span>
+## 05 / TIME
 # تقویمِ همین امروز.
 
 تاریخ شمسی و ساعت محلی ایران، با درنظرگرفتن منطقه‌ی زمانی تهران.
@@ -206,19 +176,19 @@
 
 <div align="center">
 
-`TODAY / TEHRAN`　·　`ASIA/TEHRAN`
+`TODAY / TEHRAN`　·　`ASIA / TEHRAN`
 
 [**مشاهده‌ی تقویم زنده در وب‌سایت ↗**](https://arzda-mc.github.io/info_Arzda/)
 
-<sub>تقویم و ساعت داخل وب‌سایت به‌روز می‌شوند. README یک سند ثابت است و ساعت زنده را نمایش نمی‌دهد.</sub>
+<sub>تقویم و ساعت زنده در خود وب‌سایت نمایش داده می‌شوند؛ README یک سند ثابت است.</sub>
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/divider-crimson.svg" width="100%" alt="Animated crimson divider" />
 
 <div align="right">
 
-## <span style="color:#E85B78">06 / CONTACT</span>
+## 06 / CONTACT
 # راهی برای شروع گفتگو.
 
 برای سفارش طراحی، پیشنهاد همکاری یا صحبت درباره‌ی پروژه‌ها.
@@ -227,15 +197,9 @@
 
 <div align="center">
 
-[![Rubika](https://img.shields.io/badge/RUBIKA-@Arzda__1-E85B78?style=for-the-badge)](https://rubika.ir/Arzda_1)
-[![Telegram](https://img.shields.io/badge/TELEGRAM-@Arzda__1-17202B?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Arzda_1)
-[![GitHub](https://img.shields.io/badge/GITHUB-Arzda--mc-17202B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arzda-mc)
-
-</div>
-
----
-
-<div align="center">
+[![RUBIKA](https://img.shields.io/badge/RUBIKA-@Arzda__1-E85B78?style=for-the-badge)](https://rubika.ir/Arzda_1)
+[![TELEGRAM](https://img.shields.io/badge/TELEGRAM-@Arzda__1-2389B9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Arzda_1)
+[![GITHUB](https://img.shields.io/badge/GITHUB-Arzda--mc-20202B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arzda-mc)
 
 ### A LITTLE SUPPORT GOES A LONG WAY
 
@@ -245,14 +209,12 @@
 
 [**حمایت از Arzda ↗**](https://github.com/sponsors/Arzda-mc)
 
-<br/>
+---
 
-<sub>© 2026 ARZDA / PERSONAL FIELD NOTES</sub>
-
-<br/>
+`© 2026 ARZDA`　·　`PERSONAL FIELD NOTES`
 
 [ SOURCE ON GITHUB ↗](https://github.com/Arzda-mc/info_Arzda)
 
-[بازگشت به ابتدای صفحه ↑](#-arzda)
+[بازگشت به ابتدای صفحه ↑](#arzda)
 
 </div>
