@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="arzda-readme-assets/arzda-header.svg" width="100%" alt="ARZDA animated identity" />
+<img src="arzda-header.svg" width="100%" alt="ARZDA animated identity" />
 
 <img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/Arzda.webp" width="138" alt="Arzda profile" />
 
@@ -14,9 +14,9 @@
 
 </div>
 
-<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated neon divider" />
+<img src="divider-neon.svg" width="100%" alt="Animated neon divider" />
 
-<img src="arzda-readme-assets/section-01.svg" width="100%" alt="01 About me - animated heading" />
+<img src="section-01.svg" width="100%" alt="01 About me - animated heading" />
 
 <div align="right">
 
@@ -38,8 +38,8 @@
 
 </div>
 
-<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated divider" />
-<img src="arzda-readme-assets/section-02.svg" width="100%" alt="02 Work - animated heading" />
+<img src="divider-neon.svg" width="100%" alt="Animated divider" />
+<img src="section-02.svg" width="100%" alt="02 Work - animated heading" />
 
 <div align="right">
 
@@ -71,8 +71,8 @@
 </td><td>[مخزن ↗](https://github.com/Arzda-mc/ZenusGaming)</td></tr>
 </table>
 
-<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated divider" />
-<img src="arzda-readme-assets/section-03.svg" width="100%" alt="03 Source - animated heading" />
+<img src="divider-neon.svg" width="100%" alt="Animated divider" />
+<img src="section-03.svg" width="100%" alt="03 Source - animated heading" />
 
 <div align="right">
 
@@ -87,8 +87,8 @@
 | **ZenusGaming** | [ARZDA-MC / ZENUSGAMING ↗](https://github.com/Arzda-mc/ZenusGaming) |
 | **info_Arzda** | [ARZDA-MC / INFO_ARZDA ↗](https://github.com/Arzda-mc/info_Arzda) |
 
-<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated divider" />
-<img src="arzda-readme-assets/section-04.svg" width="100%" alt="04 Offer - animated heading" />
+<img src="divider-neon.svg" width="100%" alt="Animated divider" />
+<img src="section-04.svg" width="100%" alt="04 Offer - animated heading" />
 
 <div align="right">
 
@@ -134,8 +134,8 @@
 
 </div>
 
-<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated divider" />
-<img src="arzda-readme-assets/section-05.svg" width="100%" alt="05 Time - animated heading" />
+<img src="divider-neon.svg" width="100%" alt="Animated divider" />
+<img src="section-05.svg" width="100%" alt="05 Time - animated heading" />
 
 <div align="right">
 
@@ -153,8 +153,8 @@
 
 </div>
 
-<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated divider" />
-<img src="arzda-readme-assets/section-06.svg" width="100%" alt="06 Contact - animated heading" />
+<img src="divider-neon.svg" width="100%" alt="Animated divider" />
+<img src="section-06.svg" width="100%" alt="06 Contact - animated heading" />
 
 <div align="right">
 
@@ -168,7 +168,7 @@
 [![TELEGRAM](https://img.shields.io/badge/TELEGRAM-@Arzda__1-2389B9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Arzda_1)
 [![GITHUB](https://img.shields.io/badge/GITHUB-Arzda--mc-20202B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arzda-mc)
 
-<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated divider" />
+<img src="divider-neon.svg" width="100%" alt="Animated divider" />
 
 ### A LITTLE SUPPORT GOES A LONG WAY
 

@@ -1,53 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
-<title id="title">ARZDA Personal Field Notes</title>
-<desc id="desc">Animated dark editorial banner with crimson, violet and cyan neon details.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
+<title id="t">ARZDA - Personal Field Notes</title><desc id="d">Animated dark editorial identity with shifting neon typography.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#070910"/>
-    <stop offset=".52" stop-color="#11101c"/>
-    <stop offset="1" stop-color="#07151a"/>
-  </linearGradient>
-  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#ff315f"><animate attributeName="stop-color" values="#ff315f;#a855f7;#35e6d0;#ff315f" dur="9s" repeatCount="indefinite"/></stop>
-    <stop offset=".52" stop-color="#a855f7"><animate attributeName="stop-color" values="#a855f7;#35e6d0;#ff315f;#a855f7" dur="9s" repeatCount="indefinite"/></stop>
-    <stop offset="1" stop-color="#35e6d0"><animate attributeName="stop-color" values="#35e6d0;#ff315f;#a855f7;#35e6d0" dur="9s" repeatCount="indefinite"/></stop>
-  </linearGradient>
-  <radialGradient id="glow">
-    <stop offset="0" stop-color="#ff315f" stop-opacity=".34"/>
-    <stop offset="1" stop-color="#ff315f" stop-opacity="0"/>
-  </radialGradient>
-  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-    <path d="M34 0H0V34" fill="none" stroke="#9ba6c7" stroke-opacity=".10" stroke-width="1"/>
-  </pattern>
-  <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#05070d"/><stop offset=".55" stop-color="#15101d"/><stop offset="1" stop-color="#071719"/></linearGradient>
+ <linearGradient id="n" x1="0" y1="0" x2="1" y2="0">
+  <stop stop-color="#ff315f"><animate attributeName="stop-color" values="#ff315f;#a855f7;#35e6d0;#ff315f" dur="10s" repeatCount="indefinite"/></stop>
+  <stop offset=".5" stop-color="#a855f7"><animate attributeName="stop-color" values="#a855f7;#35e6d0;#ff315f;#a855f7" dur="10s" repeatCount="indefinite"/></stop>
+  <stop offset="1" stop-color="#35e6d0"><animate attributeName="stop-color" values="#35e6d0;#ff315f;#a855f7;#35e6d0" dur="10s" repeatCount="indefinite"/></stop>
+ </linearGradient>
+ <pattern id="p" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9da8c8" stroke-opacity=".1"/></pattern>
+ <filter id="g"><feGaussianBlur stdDeviation="12"/></filter>
 </defs>
-<rect width="1200" height="390" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="390" rx="22" fill="url(#grid)"/>
-<ellipse cx="970" cy="150" rx="250" ry="190" fill="url(#glow)" filter="url(#blur)">
-  <animate attributeName="cx" values="970;820;970" dur="8s" repeatCount="indefinite"/>
-</ellipse>
-<path d="M0 310 L260 250 450 290 700 205 940 245 1200 140" fill="none" stroke="url(#neon)" stroke-opacity=".35" stroke-width="2"/>
-<path d="M0 330 L260 270 450 310 700 225 940 265 1200 160" fill="none" stroke="#35e6d0" stroke-opacity=".12"/>
-<g fill="none" stroke="url(#neon)" stroke-width="1.5" opacity=".75">
-  <rect x="42" y="42" width="1116" height="306" rx="15"/>
-  <rect x="54" y="54" width="1092" height="282" rx="10" opacity=".42"/>
-  <path d="M80 92h95M1025 298h95M80 298h42M1070 92h50"/>
-</g>
-<g fill="#ff5578">
-  <circle cx="180" cy="120" r="3"><animate attributeName="opacity" values=".15;1;.15" dur="2.4s" repeatCount="indefinite"/></circle>
-  <circle cx="1030" cy="112" r="2.5"><animate attributeName="opacity" values="1;.15;1" dur="3s" repeatCount="indefinite"/></circle>
-  <circle cx="930" cy="270" r="2"><animate attributeName="r" values="1;4;1" dur="3.6s" repeatCount="indefinite"/></circle>
-</g>
-<g font-family="Arial, sans-serif" text-anchor="middle">
-  <text x="600" y="115" fill="#a8f5e9" font-size="15" letter-spacing="7">INDEPENDENT CREATOR / WEB &amp; GAME CULTURE</text>
-  <text x="600" y="215" fill="#f5f3f7" font-size="88" font-weight="800" letter-spacing="-3">ARZDA<tspan fill="#ff5578">.</tspan></text>
-  <text x="600" y="260" fill="#c7c4d2" font-size="19" letter-spacing="6">PERSONAL FIELD NOTES</text>
-  <text x="600" y="310" fill="#a8f5e9" font-size="13" letter-spacing="5">DESIGN  /  BUILD  /  LEARN</text>
-</g>
-<path d="M600 20V370" stroke="url(#neon)" stroke-opacity=".22">
-  <animate attributeName="opacity" values=".1;.55;.1" dur="4s" repeatCount="indefinite"/>
-</path>
-<rect x="58" y="0" width="1084" height="2" fill="url(#neon)" opacity=".9">
-  <animate attributeName="y" values="0;388;0" dur="7s" repeatCount="indefinite"/>
-</rect>
+<rect width="1200" height="430" rx="24" fill="url(#bg)"/><rect width="1200" height="430" rx="24" fill="url(#p)"/>
+<ellipse cx="960" cy="210" rx="240" ry="180" fill="#ff315f" opacity=".16" filter="url(#g)"><animate attributeName="cx" values="960;760;960" dur="9s" repeatCount="indefinite"/></ellipse>
+<rect x="26" y="26" width="1148" height="378" rx="18" fill="none" stroke="url(#n)" stroke-opacity=".75"/>
+<rect x="40" y="40" width="1120" height="350" rx="12" fill="none" stroke="#a8b3d1" stroke-opacity=".16"/>
+<text x="600" y="105" text-anchor="middle" fill="#a8f5e9" font-family="Arial,sans-serif" font-size="17" letter-spacing="8">INDEPENDENT CREATOR / WEB &amp; GAME CULTURE</text>
+<text x="600" y="235" text-anchor="middle" fill="url(#n)" font-family="Arial,sans-serif" font-size="112" font-weight="800" letter-spacing="-4" filter="url(#g)" opacity=".7">ARZDA.</text>
+<text x="600" y="235" text-anchor="middle" fill="url(#n)" font-family="Arial,sans-serif" font-size="112" font-weight="800" letter-spacing="-4">ARZDA.</text>
+<text x="600" y="290" text-anchor="middle" fill="#eeeaf4" font-family="Arial,sans-serif" font-size="22" letter-spacing="7">PERSONAL FIELD NOTES</text>
+<text x="600" y="345" text-anchor="middle" fill="#a8f5e9" font-family="Arial,sans-serif" font-size="15" letter-spacing="7">DESIGN / BUILD / LEARN</text>
+<path d="M60 370H1140" stroke="url(#n)" stroke-width="2" opacity=".7"/>
+<circle cx="120" cy="150" r="4" fill="#ff5578"><animate attributeName="opacity" values=".1;1;.1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="1080" cy="320" r="4" fill="#35e6d0"><animate attributeName="opacity" values="1;.1;1" dur="2.8s" repeatCount="indefinite"/></circle>
 </svg>

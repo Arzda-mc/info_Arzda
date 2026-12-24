@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56">
+<defs><linearGradient id="g"><stop stop-color="#ff315f"><animate attributeName="stop-color" values="#ff315f;#a855f7;#35e6d0;#ff315f" dur="7s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#35e6d0"><animate attributeName="stop-color" values="#35e6d0;#ff315f;#a855f7;#35e6d0" dur="7s" repeatCount="indefinite"/></stop></linearGradient></defs>
+<path d="M0 28H1200" stroke="url(#g)" stroke-width="2" opacity=".8"/>
+<path d="M0 28H1200" stroke="url(#g)" stroke-width="10" opacity=".12" stroke-dasharray="18 18"><animate attributeName="stroke-dashoffset" values="0;-144" dur="4s" repeatCount="indefinite"/></path>
+<circle cy="28" r="4" fill="#ff5578"><animate attributeName="cx" values="0;1200;0" dur="8s" repeatCount="indefinite"/></circle>
+<circle cy="28" r="3" fill="#35e6d0"><animate attributeName="cx" values="1200;0;1200" dur="10s" repeatCount="indefinite"/></circle>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="TIME - تقویمِ همین امروز">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#35e6d0"><animate attributeName="stop-color" values="#35e6d0;#a855f7;#a855f7;#35e6d0" dur="8s" repeatCount="indefinite"/></stop>
+  <stop offset="1" stop-color="#a855f7"><animate attributeName="stop-color" values="#a855f7;#35e6d0;#a855f7;#a855f7" dur="8s" repeatCount="indefinite"/></stop>
+ </linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080a12"/><stop offset="1" stop-color="#11101c"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="1198" height="188" rx="18" fill="url(#bg)" stroke="url(#g)" stroke-opacity=".55"/>
+<path d="M28 150H1172" stroke="url(#g)" stroke-opacity=".4"/>
+<path d="M28 26h110M1062 26h110" stroke="url(#g)" stroke-width="2"/>
+<text x="58" y="72" fill="url(#g)" font-family="Arial,sans-serif" font-size="20" letter-spacing="6"> 05 / TIME </text>
+<text x="1140" y="122" text-anchor="end" fill="#f5f2f8" font-family="Tahoma,Vazirmatn,sans-serif" font-size="43" font-weight="700">تقویمِ همین امروز</text>
+<circle cx="1135" cy="54" r="5" fill="#35e6d0"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="1160" cy="54" r="3" fill="#a855f7"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle>
+<rect x="28" y="148" width="180" height="3" fill="url(#g)" filter="url(#glow)"><animate attributeName="width" values="80;340;80" dur="5s" repeatCount="indefinite"/></rect>
+</svg>
