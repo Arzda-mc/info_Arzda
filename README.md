@@ -1,25 +1,24 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/arzda-header.svg" width="100%" alt="ARZDA animated header" />
+<img src="arzda-readme-assets/arzda-header.svg" width="100%" alt="ARZDA animated identity" />
 
-<br/>
+<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/Arzda.webp" width="138" alt="Arzda profile" />
 
-<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/Arzda.webp" width="145" alt="Arzda profile" />
-
-### PERSONAL FIELD NOTES
+**PERSONAL FIELD NOTES**  
 `INDEPENDENT CREATOR / WEB & GAME CULTURE`
 
-[![WEBSITE](https://img.shields.io/badge/OPEN_PERSONAL_WEBSITE-E85B78?style=for-the-badge&logo=githubpages&logoColor=white)](https://arzda-mc.github.io/info_Arzda/)
+[![PERSONAL WEBSITE](https://img.shields.io/badge/PERSONAL_WEBSITE-E85B78?style=for-the-badge&logo=githubpages&logoColor=white)](https://arzda-mc.github.io/info_Arzda/)
 [![GITHUB](https://img.shields.io/badge/GITHUB-ARZDA--MC-20202B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arzda-mc)
 
 `03 SITES`　/　`02 CLANS`　/　`01 SERVER`
 
 </div>
 
-<div align="right">
+<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated neon divider" />
 
-## 01 / ME
-# نه نقطه‌ی پایان، فقط یک ایستگاه.
+<img src="arzda-readme-assets/section-01.svg" width="100%" alt="01 About me - animated heading" />
+
+<div align="right">
 
 سلام و درود. من **Arzda** هستم؛ اینجا دفتر کارهای من است، نه یک رزومه‌ی رسمی و خشک. سه وب‌سایت برای دو کلن و یک سرور ساخته‌ام و هنوز دارم یاد می‌گیرم، خراب می‌کنم، اصلاح می‌کنم و چیزهای تازه می‌سازم. این صفحه جایی‌ست برای دیدن ردّ این مسیر.
 
@@ -39,75 +38,43 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/divider-crimson.svg" width="100%" alt="Animated neon divider" />
+<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated divider" />
+<img src="arzda-readme-assets/section-02.svg" width="100%" alt="02 Work - animated heading" />
 
 <div align="right">
-
-## 02 / WORK
-# چیزهایی که ساخته‌ام.
 
 سه تجربه‌ی منتشرشده، به ترتیب معرفی.
 
 </div>
 
 <table>
-<tr>
-<td align="center" width="8%"><strong>01</strong></td>
-<td width="67%">
+<tr><td align="center"><strong>01</strong></td><td>
 
-**کلن LEON**  
-<sub>MINECRAFT / CLAN</sub>
+**کلن LEON** · <sub>MINECRAFT / CLAN</sub>
 
 وب‌سایت کلن لئون؛ فضایی برای معرفی اعضا، هویت کلن و محتوای جامعه‌ی Minecraft.
 
-</td>
-<td align="center" width="25%">
+</td><td>[وب‌سایت ↗](https://arzda-mc.github.io/Leon/)<br/>[مخزن ↗](https://github.com/Arzda-mc/Leon)</td></tr>
+<tr><td align="center"><strong>02</strong></td><td>
 
-[مشاهده‌ی وب‌سایت ↗](https://arzda-mc.github.io/Leon/)  
-[مخزن کد ↗](https://github.com/Arzda-mc/Leon)
-
-</td>
-</tr>
-<tr>
-<td align="center"><strong>02</strong></td>
-<td>
-
-**کلن نازی · Persian Mine**  
-<sub>MINECRAFT / CLAN</sub>
+**کلن نازی · Persian Mine** · <sub>MINECRAFT / CLAN</sub>
 
 پروژه‌ی وب مرتبط با کلن نقش‌آفرینی در مجموعه‌ی Persian Mine. عنوان این مورد نام پروژه است.
 
-</td>
-<td align="center">
+</td><td>[مخزن ↗](https://github.com/Arzda-mc/nazism-persian-mine)</td></tr>
+<tr><td align="center"><strong>03</strong></td><td>
 
-[مخزن کد ↗](https://github.com/Arzda-mc/nazism-persian-mine)
-
-</td>
-</tr>
-<tr>
-<td align="center"><strong>03</strong></td>
-<td>
-
-**ZenusGaming**  
-<sub>MINECRAFT / SERVER</sub>
+**ZenusGaming** · <sub>MINECRAFT / SERVER</sub>
 
 وب‌سایت سرور زنوس گیمینگ؛ معرفی فضای بازی و اطلاعات مربوط به سرور.
 
-</td>
-<td align="center">
-
-[مخزن کد ↗](https://github.com/Arzda-mc/ZenusGaming)
-
-</td>
-</tr>
+</td><td>[مخزن ↗](https://github.com/Arzda-mc/ZenusGaming)</td></tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/divider-cyan.svg" width="100%" alt="Animated cyan divider" />
+<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated divider" />
+<img src="arzda-readme-assets/section-03.svg" width="100%" alt="03 Source - animated heading" />
 
 <div align="right">
-
-## 03 / SOURCE
-# پشت صحنه‌ی پروژه‌ها.
 
 مخزن‌های عمومی GitHub برای دیدن ساختار و فایل‌های هر پروژه.
 
@@ -120,12 +87,10 @@
 | **ZenusGaming** | [ARZDA-MC / ZENUSGAMING ↗](https://github.com/Arzda-mc/ZenusGaming) |
 | **info_Arzda** | [ARZDA-MC / INFO_ARZDA ↗](https://github.com/Arzda-mc/info_Arzda) |
 
-<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/divider-gold.svg" width="100%" alt="Animated gold divider" />
+<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated divider" />
+<img src="arzda-readme-assets/section-04.svg" width="100%" alt="04 Offer - animated heading" />
 
 <div align="right">
-
-## 04 / OFFER
-# تقریباً هر ایده‌ای، یک وب‌سایت.
 
 فرقی نمی‌کند برای کسب‌وکار، مجموعه، کلن، سرور بازی، نمونه‌کار شخصی، فروشگاه، وب‌سایت معرفی یا یک ایده‌ی کاملاً متفاوت سایت بخواهی؛ می‌توانم متناسب با نیاز و سلیقه‌ات طراحی و پیاده‌سازی‌اش کنم.
 
@@ -167,8 +132,12 @@
 
 هر نوع وب‌سایتی که در ذهن داری قابل بررسی است. قبل از شروع، درباره‌ی امکانات، زمان اجرا و هزینه شفاف صحبت می‌کنیم. برای دیده‌شدن در گوگل می‌توان زیرساخت و محتوا را بهینه کرد، اما رتبه‌ی اول یا زمان قطعی ایندکس‌شدن قابل تضمین نیست.
 
-## 05 / TIME
-# تقویمِ همین امروز.
+</div>
+
+<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated divider" />
+<img src="arzda-readme-assets/section-05.svg" width="100%" alt="05 Time - animated heading" />
+
+<div align="right">
 
 تاریخ شمسی و ساعت محلی ایران، با درنظرگرفتن منطقه‌ی زمانی تهران.
 
@@ -184,12 +153,10 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Arzda-mc/info_Arzda/main/divider-crimson.svg" width="100%" alt="Animated crimson divider" />
+<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated divider" />
+<img src="arzda-readme-assets/section-06.svg" width="100%" alt="06 Contact - animated heading" />
 
 <div align="right">
-
-## 06 / CONTACT
-# راهی برای شروع گفتگو.
 
 برای سفارش طراحی، پیشنهاد همکاری یا صحبت درباره‌ی پروژه‌ها.
 
@@ -200,6 +167,8 @@
 [![RUBIKA](https://img.shields.io/badge/RUBIKA-@Arzda__1-E85B78?style=for-the-badge)](https://rubika.ir/Arzda_1)
 [![TELEGRAM](https://img.shields.io/badge/TELEGRAM-@Arzda__1-2389B9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Arzda_1)
 [![GITHUB](https://img.shields.io/badge/GITHUB-Arzda--mc-20202B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arzda-mc)
+
+<img src="arzda-readme-assets/divider-neon.svg" width="100%" alt="Animated divider" />
 
 ### A LITTLE SUPPORT GOES A LONG WAY
 
